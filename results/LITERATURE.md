@@ -1183,7 +1183,7 @@ Four claims were tested, each with its rules committed first. None places Lakale
 | [E74](literature/e74_labial_chain.md) | \*b became *h* only where \*p had not | **Dropped.** Makuva has *h* for both, as van Engelenhoven (2009) says |
 | [E75](literature/e75_neighbours.md) | Galoli is the closest language in sound changes | **Not shown.** It ranks sixth or seventh; no language stands out |
 | [E76](literature/e76_shared_words.md) | Lakalei and Idaté share at least five words found nowhere else | **Dropped.** Three, of which one at most is a real innovation |
-| [E77](literature/e77_galoli.md) | Galoli lost \*p, and the *h* of its numerals is a prefix | **Supported proposal.** Eight words agree, but only three are new, and the rule asked for five. *Hihir* 'choose' may count against it. In a 1903 Galoli text the *h* is gone where the prefix is: *ihito* 7, *ito nulo* 70 |
+| [E77](literature/e77_galoli.md) | Galoli lost \*p, and the *h* of its numerals is a prefix | **Supported proposal.** Eight words agree, but only three are new, and the rule asked for five. *Hihir* 'choose' may count against it. In a 1903 Galoli text the *h* is gone where the prefix is: *ihito* 7, *ito nulo* 70. A modern list without a stated source has the same for 40, 70 and 80 |
 
 E77 appears to be new. If right, Galoli has the same two labial changes as Lakalei and Idaté (\*p lost, \*b > *h*), and the loss of \*p runs through all of Wetar-Atauro.
 
@@ -1194,7 +1194,7 @@ E77 appears to be new. If right, Galoli has the same two labial changes as Lakal
   - **Ferreira and Morito (2005a, b)**: Idaté texts in the TL-NCC periodical *Hakerek kona ba Timor Loro Sa'e* 14 and 15.
 
   The same audit lists comparison sources:
-  - **Galoli:** Sadnyana (1994), *Struktur bahasa Galolen*, in the same ministry repository as Purwa (1994). It would add Galoli tokens, which E58's reading of \*b > h and \*k > ∅ rests on.
+  - **Galoli:** Sadnyana (1994), *Struktur bahasa Galolen*, in the same ministry repository as Purwa (1994). It would add Galoli tokens, which E58's reading of \*b > h and \*k > ∅ rests on, and E77 needs it. Record: repositori.kemendikdasmen.go.id/3858; the server did not answer on 27 December 2026.
   - **Mambae:** Grimes, Marçal and Fereira (2014), *Introductory Dictionary of Mambae (Same)*.
   - **Tokodede:** the Lekede'e Study Group's (2006) Tokodede–Tetun–English dictionary.
   - **Welaun:** da Silva's (2012) Wekais–Tetun dictionary.
