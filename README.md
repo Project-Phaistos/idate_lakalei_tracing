@@ -84,7 +84,7 @@ bash reproduce.sh full        # the whole pipeline from the upstream data (many 
 
 ## How to cite
 
-> Crowley, Dennis. 2026. Where do Idaté and Lakalei belong? A pre-registered lexical-phylogenetic test of two classifications of Timor's Austronesian languages. Working paper, Phaistos Labs. https://github.com/DenC-dev/liabut
+> Crowley, Dennis. 2026. Where do Idaté and Lakalei belong? A pre-registered lexical-phylogenetic test of two classifications of Timor's Austronesian languages. Working paper, Phaistos Labs. https://github.com/Project-Phaistos/idate_lakalei_tracing
 
 [CITATION.cff](CITATION.cff) has the same reference in machine-readable form. If you use the data, please also cite the original sources listed in [PROVENANCE.md](PROVENANCE.md).
 

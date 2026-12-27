@@ -5,5 +5,5 @@
   "description": "Data, code, protocol and results for a pre-registered computational test of two disputed placements in the Austronesian languages of Timor (Lakalei-Idate and Welaun), with a second round of analyses declared after a mock referee report. Data keep their sources' licences; code is MIT-licensed.",
   "license": "MIT",
   "keywords": ["Timor", "Austronesian", "subgrouping", "computational phylogenetics", "language contact", "pre-registration"],
-  "related_identifiers": [{"identifier": "https://github.com/DenC-dev/liabut", "relation": "isSupplementTo", "scheme": "url"}]
+  "related_identifiers": [{"identifier": "https://github.com/Project-Phaistos/idate_lakalei_tracing", "relation": "isSupplementTo", "scheme": "url"}]
 }

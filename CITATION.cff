@@ -9,7 +9,7 @@ authors:
 version: "4.0.0"
 date-released: 2026-11-16
 license: MIT
-repository-code: "https://github.com/DenC-dev/liabut"
+repository-code: "https://github.com/Project-Phaistos/idate_lakalei_tracing"
 keywords:
   - Timor
   - Austronesian
@@ -33,4 +33,4 @@ preferred-citation:
   year: 2026
   month: 12
   notes: "Working paper"
-  url: "https://github.com/DenC-dev/liabut"
+  url: "https://github.com/Project-Phaistos/idate_lakalei_tracing"

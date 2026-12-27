@@ -285,7 +285,7 @@ The confirmatory lexical content is small: the pre-registered rule returned "unr
 
 # Data and code {.unnumbered}
 
-All data, code, results, the protocol and its addenda are at <https://github.com/DenC-dev/liabut>. `reproduce.sh principal` rebuilds every estimate in the main text from the stored codings and tree samples, and lists each with its source file in `results/principal_estimates.csv`; `reproduce.sh full` reruns the whole pipeline from pinned upstream data. `DATA_DICTIONARY.md` documents every lect, character, cognate assignment and exclusion code; `PROVENANCE.md` gives sources, versions and permissions; `derived/audit/` holds the exclusion trail, the decisive comparisons and the \*p reflex table. The Supplement reports the exploratory analyses not discussed here. Code is MIT-licensed; data keep their sources' licenses.
+All data, code, results, the protocol and its addenda are at <https://github.com/Project-Phaistos/idate_lakalei_tracing>. `reproduce.sh principal` rebuilds every estimate in the main text from the stored codings and tree samples, and lists each with its source file in `results/principal_estimates.csv`; `reproduce.sh full` reruns the whole pipeline from pinned upstream data. `DATA_DICTIONARY.md` documents every lect, character, cognate assignment and exclusion code; `PROVENANCE.md` gives sources, versions and permissions; `derived/audit/` holds the exclusion trail, the decisive comparisons and the \*p reflex table. The Supplement reports the exploratory analyses not discussed here. Code is MIT-licensed; data keep their sources' licenses.
 
 
 # References {.unnumbered}
