@@ -1,0 +1,247 @@
+{
+ "result": {
+  "varieties": 18,
+  "tested": 18,
+  "fit": 15,
+  "both_types_among_fits": false,
+  "second_reading_tested": 18,
+  "second_reading_fit": 10,
+  "inherited": false
+ },
+ "varieties": [
+  {
+   "lect": "kema1243",
+   "pronoun": [
+    "ʔua"
+   ],
+   "pronoun_has_r": false,
+   "words": 6,
+   "kept": 0,
+   "fits": true,
+   "table_05_06_words": 2,
+   "table_05_06_kept": 0,
+   "fits_table_05_06_only": true
+  },
+  {
+   "lect": "kema1243-kaila",
+   "pronoun": [
+    "ua"
+   ],
+   "pronoun_has_r": false,
+   "words": 9,
+   "kept": 0,
+   "fits": true,
+   "table_05_06_words": 4,
+   "table_05_06_kept": 0,
+   "fits_table_05_06_only": true
+  },
+  {
+   "lect": "kema1243-kutu",
+   "pronoun": [
+    "bua"
+   ],
+   "pronoun_has_r": false,
+   "words": 7,
+   "kept": 0,
+   "fits": true,
+   "table_05_06_words": 3,
+   "table_05_06_kept": 0,
+   "fits_table_05_06_only": true
+  },
+  {
+   "lect": "kema1243-leol",
+   "pronoun": [
+    "ua"
+   ],
+   "pronoun_has_r": false,
+   "words": 7,
+   "kept": 0,
+   "fits": true,
+   "table_05_06_words": 4,
+   "table_05_06_kept": 0,
+   "fits_table_05_06_only": true
+  },
+  {
+   "lect": "kema1243-leos",
+   "pronoun": [
+    "ua"
+   ],
+   "pronoun_has_r": false,
+   "words": 7,
+   "kept": 0,
+   "fits": true,
+   "table_05_06_words": 3,
+   "table_05_06_kept": 0,
+   "fits_table_05_06_only": true
+  },
+  {
+   "lect": "kema1243-sane",
+   "pronoun": [
+    "ua"
+   ],
+   "pronoun_has_r": false,
+   "words": 8,
+   "kept": 0,
+   "fits": true,
+   "table_05_06_words": 4,
+   "table_05_06_kept": 0,
+   "fits_table_05_06_only": true
+  },
+  {
+   "lect": "mamb1306",
+   "pronoun": [
+    "ʔuˈra"
+   ],
+   "pronoun_has_r": true,
+   "words": 4,
+   "kept": 1,
+   "fits": false,
+   "table_05_06_words": 1,
+   "table_05_06_kept": 1,
+   "fits_table_05_06_only": true
+  },
+  {
+   "lect": "mamb1306-Caile",
+   "pronoun": [
+    "ua"
+   ],
+   "pronoun_has_r": false,
+   "words": 7,
+   "kept": 3,
+   "fits": true,
+   "table_05_06_words": 3,
+   "table_05_06_kept": 3,
+   "fits_table_05_06_only": false
+  },
+  {
+   "lect": "mamb1306-Chatu",
+   "pronoun": [
+    "ua"
+   ],
+   "pronoun_has_r": false,
+   "words": 7,
+   "kept": 3,
+   "fits": true,
+   "table_05_06_words": 3,
+   "table_05_06_kept": 3,
+   "fits_table_05_06_only": false
+  },
+  {
+   "lect": "mamb1306-Claul",
+   "pronoun": [
+    "ua"
+   ],
+   "pronoun_has_r": false,
+   "words": 6,
+   "kept": 2,
+   "fits": true,
+   "table_05_06_words": 2,
+   "table_05_06_kept": 2,
+   "fits_table_05_06_only": false
+  },
+  {
+   "lect": "mamb1306-Cliqu",
+   "pronoun": [
+    "ua"
+   ],
+   "pronoun_has_r": false,
+   "words": 6,
+   "kept": 2,
+   "fits": true,
+   "table_05_06_words": 2,
+   "table_05_06_kept": 2,
+   "fits_table_05_06_only": false
+  },
+  {
+   "lect": "mamb1306-NWbar",
+   "pronoun": [
+    "ua"
+   ],
+   "pronoun_has_r": false,
+   "words": 6,
+   "kept": 2,
+   "fits": true,
+   "table_05_06_words": 2,
+   "table_05_06_kept": 2,
+   "fits_table_05_06_only": false
+  },
+  {
+   "lect": "mamb1306-NWhat",
+   "pronoun": [
+    "ua"
+   ],
+   "pronoun_has_r": false,
+   "words": 6,
+   "kept": 2,
+   "fits": true,
+   "table_05_06_words": 2,
+   "table_05_06_kept": 2,
+   "fits_table_05_06_only": false
+  },
+  {
+   "lect": "mamb1306-NWrai",
+   "pronoun": [
+    "ua"
+   ],
+   "pronoun_has_r": false,
+   "words": 7,
+   "kept": 3,
+   "fits": true,
+   "table_05_06_words": 3,
+   "table_05_06_kept": 3,
+   "fits_table_05_06_only": false
+  },
+  {
+   "lect": "mamb1306-Sbeta",
+   "pronoun": [
+    "ua"
+   ],
+   "pronoun_has_r": false,
+   "words": 6,
+   "kept": 2,
+   "fits": true,
+   "table_05_06_words": 2,
+   "table_05_06_kept": 2,
+   "fits_table_05_06_only": false
+  },
+  {
+   "lect": "mamb1306-Slete",
+   "pronoun": [
+    "ura"
+   ],
+   "pronoun_has_r": true,
+   "words": 8,
+   "kept": 4,
+   "fits": false,
+   "table_05_06_words": 4,
+   "table_05_06_kept": 4,
+   "fits_table_05_06_only": true
+  },
+  {
+   "lect": "mamb1306-Sudo",
+   "pronoun": [
+    "ura"
+   ],
+   "pronoun_has_r": true,
+   "words": 6,
+   "kept": 2,
+   "fits": false,
+   "table_05_06_words": 2,
+   "table_05_06_kept": 2,
+   "fits_table_05_06_only": true
+  },
+  {
+   "lect": "tuku1254",
+   "pronoun": [
+    "ʔuː"
+   ],
+   "pronoun_has_r": false,
+   "words": 6,
+   "kept": 0,
+   "fits": true,
+   "table_05_06_words": 2,
+   "table_05_06_kept": 0,
+   "fits_table_05_06_only": true
+  }
+ ]
+}
