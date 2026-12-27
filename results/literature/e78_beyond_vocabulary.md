@@ -124,7 +124,7 @@ Forms: `e82_forms.csv`. Counts: `e82_grammar_words.json`.
 | 'they' | \*si ida | *romo, roʔo, roːm, roː* (20 of 20) | *sira* | 0 of 20 | **Yes** |
 | 'twenty' | \*duha ŋa puluq, "two ten" | "ten two" (16 of 20) | "two ten" | 4 of 20 | Supporting only |
 
-- **Second collections.** Idaté *ni* and *siɾa* are in Alcantara (2015: 128–129), beside Klamer's and Dawson's lists. Lakalei *ni* and *sira* are in ALK1-026, beside Klamer's. Ferreira (2005) could not be opened from here, so it was not used. Mandaru et al. (1998) confirm Kemak *ua*, *romo* and *gulurua*; their book was read through an automatic summary of a scan with recognition errors.
+- **Second collections.** Idaté *ni* and *siɾa* are in Alcantara (2015: 128–129), beside Klamer's and Dawson's lists. Lakalei *ni* and *sira* are in ALK1-026, beside Klamer's. Ferreira (2005) could not be opened from here, so it was not used. Mandaru et al. (1998) confirm Kemak *ua* and *romo* (p. 30) and *gulurua* (pp. 18, 49), checked on the pages themselves. They also record an older 'they' beside *romo*, in possession: see [the Kemak grammar, read directly](e83_pronouns_and_placement.md#the-kemak-grammar-read-directly).
 - **The loan check is the strength of the result.** Central Mambae has taken over Tetun's way of saying the tens, and some of its varieties even add *sira* after their own word (*roː sira* 'they'). Yet all of them kept *ua* and *roː*. So a language here can take a good deal from Tetun without losing these two pronouns. Nor is *ni* simply Tetun *nia*.
 - **Welaun** has neither pronoun (*nia, sila*), so they mark Kemak, Tokodede and Mambae, not all of Central Timor. This agrees with Grimes and Edwards's Nuclear Central Timor.
 
