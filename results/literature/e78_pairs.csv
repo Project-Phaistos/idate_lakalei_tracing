@@ -1,0 +1,299 @@
+Language_A,Language_B,Km,Difference,Residual
+Adonara,Alorese,122,0.16,-0.126
+Adonara,Baikeno,165,0.295,-0.001
+Adonara,Dhao,282,0.301,-0.011
+Adonara,Ili'uun,307,0.237,-0.078
+Adonara,Kambera,365,0.381,0.061
+Adonara,Kedang,68,0.293,0.025
+Adonara,Kéo,218,0.227,-0.077
+Adonara,Lamaholot,39,0.198,-0.053
+Adonara,Lamboya,446,0.253,-0.073
+Adonara,Leti (Indonesia),497,0.276,-0.053
+Adonara,Lewotobi,52,0.159,-0.101
+Adonara,Luang,527,0.273,-0.059
+Adonara,Mambae,272,0.336,0.025
+Adonara,Manggarai,312,0.271,-0.044
+Adonara,Nauete,396,0.284,-0.038
+Adonara,Rembong-Wangka,242,0.167,-0.141
+Adonara,Hawu,287,0.32,0.008
+Adonara,Selaru,859,0.325,-0.022
+Adonara,Eastern Atadei,45,0.222,-0.034
+Adonara,Termanu,268,0.25,-0.061
+Adonara,Tetun Dili,268,0.268,-0.043
+Adonara,Tugun,395,0.287,-0.035
+Adonara,Waima'a,348,0.284,-0.035
+Adonara,West Damar,613,0.228,-0.108
+Alorese,Baikeno,125,0.328,0.041
+Alorese,Dhao,339,0.252,-0.066
+Alorese,Ili'uun,185,0.194,-0.105
+Alorese,Kambera,480,0.386,0.058
+Alorese,Kedang,54,0.344,0.083
+Alorese,Kéo,339,0.15,-0.168
+Alorese,Lamaholot,162,0.252,-0.043
+Alorese,Lamboya,566,0.405,0.071
+Alorese,Leti (Indonesia),375,0.294,-0.027
+Alorese,Lewotobi,171,0.191,-0.106
+Alorese,Luang,405,0.343,0.02
+Alorese,Mambae,173,0.175,-0.122
+Alorese,Manggarai,435,0.29,-0.035
+Alorese,Nauete,278,0.215,-0.097
+Alorese,Rembong-Wangka,364,0.194,-0.126
+Alorese,Hawu,372,0.32,-0.001
+Alorese,Selaru,737,0.252,-0.089
+Alorese,Eastern Atadei,87,0.211,-0.065
+Alorese,Termanu,306,0.273,-0.042
+Alorese,Tetun Dili,151,0.243,-0.05
+Alorese,Tugun,273,0.255,-0.056
+Alorese,Waima'a,229,0.238,-0.068
+Alorese,West Damar,491,0.247,-0.082
+Baikeno,Dhao,240,0.348,0.041
+Baikeno,Ili'uun,245,0.353,0.045
+Baikeno,Kambera,445,0.359,0.033
+Baikeno,Kedang,133,0.344,0.055
+Baikeno,Kéo,333,0.38,0.063
+Baikeno,Lamaholot,192,0.271,-0.029
+Baikeno,Leti (Indonesia),396,0.373,0.051
+Baikeno,Lewotobi,187,0.338,0.039
+Baikeno,Luang,425,0.391,0.066
+Baikeno,Mambae,135,0.409,0.12
+Baikeno,Manggarai,440,0.413,0.087
+Baikeno,Nauete,282,0.333,0.021
+Baikeno,Rembong-Wangka,371,0.338,0.018
+Baikeno,Hawu,297,0.369,0.056
+Baikeno,Selaru,748,0.406,0.064
+Baikeno,Termanu,196,0.354,0.053
+Baikeno,Tetun Dili,168,0.243,-0.053
+Baikeno,Tugun,323,0.279,-0.037
+Baikeno,Waima'a,243,0.283,-0.024
+Baikeno,West Damar,536,0.433,0.101
+Dhao,Ili'uun,485,0.3,-0.029
+Dhao,Kambera,284,0.347,0.035
+Dhao,Kedang,312,0.414,0.099
+Dhao,Kéo,265,0.254,-0.056
+Dhao,Lamaholot,272,0.368,0.057
+Dhao,Lamboya,383,0.355,0.033
+Dhao,Leti (Indonesia),622,0.359,0.023
+Dhao,Lewotobi,252,0.291,-0.017
+Dhao,Luang,649,0.347,0.01
+Dhao,Mambae,357,0.246,-0.074
+Dhao,Manggarai,358,0.339,0.02
+Dhao,Nauete,505,0.305,-0.025
+Dhao,Rembong-Wangka,313,0.243,-0.073
+Dhao,Hawu,93,0.202,-0.076
+Dhao,Selaru,956,0.339,-0.011
+Dhao,Eastern Atadei,274,0.408,0.097
+Dhao,Termanu,56,0.287,0.024
+Dhao,Tetun Dili,405,0.256,-0.067
+Dhao,Tugun,561,0.316,-0.017
+Dhao,Waima'a,474,0.247,-0.081
+Dhao,West Damar,769,0.369,0.026
+Ili'uun,Kambera,663,0.34,0.002
+Ili'uun,Kedang,239,0.347,0.04
+Ili'uun,Kéo,524,0.226,-0.105
+Ili'uun,Lamaholot,346,0.292,-0.026
+Ili'uun,Lamboya,750,0.412,0.07
+Ili'uun,Leti (Indonesia),199,0.32,0.019
+Ili'uun,Lewotobi,356,0.269,-0.051
+Ili'uun,Luang,228,0.333,0.028
+Ili'uun,Mambae,157,0.255,-0.039
+Ili'uun,Manggarai,618,0.354,0.017
+Ili'uun,Nauete,133,0.178,-0.111
+Ili'uun,Rembong-Wangka,548,0.258,-0.075
+Ili'uun,Hawu,537,0.356,0.024
+Ili'uun,Selaru,558,0.327,-0.006
+Ili'uun,Eastern Atadei,271,0.316,0.005
+Ili'uun,Termanu,439,0.293,-0.033
+Ili'uun,Tetun Dili,89,0.213,-0.064
+Ili'uun,Tugun,89,0.206,-0.071
+Ili'uun,Waima'a,89,0.23,-0.047
+Ili'uun,West Damar,307,0.289,-0.026
+Kambera,Kedang,430,0.423,0.098
+Kambera,Kéo,159,0.368,0.074
+Kambera,Lamaholot,329,0.47,0.153
+Kambera,Lamboya,100,0.379,0.099
+Kambera,Leti (Indonesia),838,0.346,0.0
+Kambera,Lewotobi,313,0.345,0.029
+Kambera,Luang,867,0.342,-0.004
+Kambera,Mambae,580,0.387,0.053
+Kambera,Manggarai,148,0.306,0.013
+Kambera,Nauete,726,0.412,0.071
+Kambera,Rembong-Wangka,171,0.354,0.057
+Kambera,Hawu,191,0.296,-0.004
+Kambera,Selaru,1193,0.402,0.045
+Kambera,Eastern Atadei,393,0.493,0.17
+Kambera,Termanu,335,0.367,0.05
+Kambera,Tetun Dili,604,0.439,0.103
+Kambera,Tugun,750,0.355,0.013
+Kambera,Waima'a,684,0.402,0.063
+Kambera,West Damar,968,0.379,0.029
+Kedang,Kéo,285,0.382,0.069
+Kedang,Lamaholot,107,0.41,0.127
+Kedang,Lamboya,513,0.329,-0.001
+Kedang,Leti (Indonesia),430,0.39,0.065
+Kedang,Lewotobi,118,0.284,-0.001
+Kedang,Luang,459,0.385,0.057
+Kedang,Mambae,216,0.427,0.123
+Kedang,Manggarai,380,0.3,-0.021
+Kedang,Nauete,331,0.352,0.035
+Kedang,Rembong-Wangka,310,0.295,-0.02
+Kedang,Hawu,333,0.369,0.052
+Kedang,Selaru,791,0.355,0.011
+Kedang,Eastern Atadei,40,0.379,0.127
+Kedang,Termanu,286,0.31,-0.003
+Kedang,Tetun Dili,203,0.393,0.09
+Kedang,Tugun,327,0.364,0.047
+Kedang,Waima'a,282,0.365,0.053
+Kedang,West Damar,545,0.337,0.004
+Kéo,Lamaholot,179,0.333,0.035
+Kéo,Lamboya,229,0.347,0.042
+Kéo,Leti (Indonesia),710,0.339,-0.001
+Kéo,Lewotobi,168,0.22,-0.077
+Kéo,Luang,739,0.398,0.056
+Kéo,Mambae,465,0.226,-0.101
+Kéo,Manggarai,108,0.273,-0.01
+Kéo,Nauete,603,0.205,-0.131
+Kéo,Rembong-Wangka,49,0.204,-0.054
+Kéo,Hawu,198,0.316,0.015
+Kéo,Selaru,1070,0.254,-0.099
+Kéo,Eastern Atadei,253,0.28,-0.029
+Kéo,Termanu,295,0.348,0.035
+Kéo,Tetun Dili,477,0.215,-0.113
+Kéo,Tugun,612,0.33,-0.006
+Kéo,Waima'a,558,0.234,-0.099
+Kéo,West Damar,830,0.28,-0.065
+Lamaholot,Lamboya,408,0.333,0.01
+Lamaholot,Leti (Indonesia),536,0.348,0.016
+Lamaholot,Lewotobi,21,0.295,0.063
+Lamaholot,Luang,566,0.348,0.014
+Lamaholot,Mambae,308,0.395,0.08
+Lamaholot,Manggarai,273,0.446,0.135
+Lamaholot,Nauete,435,0.364,0.038
+Lamaholot,Rembong-Wangka,202,0.287,-0.015
+Lamaholot,Hawu,265,0.447,0.137
+Lamaholot,Selaru,898,0.347,-0.001
+Lamaholot,Eastern Atadei,81,0.324,0.05
+Lamaholot,Termanu,266,0.321,0.011
+Lamaholot,Tetun Dili,307,0.317,0.002
+Lamaholot,Tugun,435,0.327,0.002
+Lamaholot,Waima'a,387,0.3,-0.022
+Lamaholot,West Damar,652,0.368,0.03
+Lamboya,Leti (Indonesia),930,0.363,0.014
+Lamboya,Lewotobi,395,0.3,-0.023
+Lamboya,Luang,960,0.435,0.086
+Lamboya,Mambae,675,0.333,-0.006
+Lamboya,Manggarai,167,0.291,-0.005
+Lamboya,Nauete,819,0.391,0.046
+Lamboya,Rembong-Wangka,221,0.367,0.062
+Lamboya,Hawu,290,0.356,0.043
+Lamboya,Selaru,1287,0.367,0.008
+Lamboya,Eastern Atadei,479,0.371,0.043
+Lamboya,Termanu,434,0.345,0.02
+Lamboya,Tetun Dili,696,0.367,0.027
+Lamboya,Tugun,838,0.439,0.093
+Lamboya,Waima'a,777,0.306,-0.038
+Lamboya,West Damar,1056,0.305,-0.048
+Leti (Indonesia),Lewotobi,543,0.383,0.05
+Leti (Indonesia),Luang,30,0.257,0.014
+Leti (Indonesia),Mambae,266,0.377,0.067
+Leti (Indonesia),Manggarai,809,0.388,0.044
+Leti (Indonesia),Nauete,117,0.395,0.11
+Leti (Indonesia),Rembong-Wangka,738,0.292,-0.05
+Leti (Indonesia),Hawu,691,0.315,-0.025
+Leti (Indonesia),Selaru,362,0.333,0.014
+Leti (Indonesia),Eastern Atadei,457,0.342,0.015
+Leti (Indonesia),Termanu,569,0.311,-0.023
+Leti (Indonesia),Tetun Dili,234,0.381,0.074
+Leti (Indonesia),Tugun,119,0.282,-0.004
+Leti (Indonesia),Waima'a,154,0.349,0.055
+Leti (Indonesia),West Damar,156,0.303,0.009
+Lewotobi,Luang,573,0.353,0.02
+Lewotobi,Mambae,308,0.299,-0.016
+Lewotobi,Manggarai,266,0.239,-0.071
+Lewotobi,Nauete,439,0.293,-0.033
+Lewotobi,Rembong-Wangka,195,0.206,-0.095
+Lewotobi,Hawu,244,0.368,0.06
+Lewotobi,Selaru,905,0.282,-0.066
+Lewotobi,Eastern Atadei,86,0.284,0.008
+Lewotobi,Termanu,248,0.325,0.016
+Lewotobi,Tetun Dili,312,0.333,0.018
+Lewotobi,Tugun,445,0.36,0.034
+Lewotobi,Waima'a,393,0.267,-0.056
+Lewotobi,West Damar,662,0.288,-0.05
+Luang,Mambae,294,0.402,0.088
+Luang,Manggarai,839,0.405,0.06
+Luang,Nauete,145,0.391,0.1
+Luang,Rembong-Wangka,768,0.303,-0.04
+Luang,Hawu,719,0.355,0.014
+Luang,Selaru,332,0.353,0.036
+Luang,Eastern Atadei,487,0.361,0.032
+Luang,Termanu,595,0.317,-0.018
+Luang,Tetun Dili,264,0.374,0.064
+Luang,Tugun,146,0.294,0.002
+Luang,Waima'a,183,0.356,0.057
+Luang,West Damar,138,0.311,0.021
+Mambae,Manggarai,570,0.302,-0.032
+Mambae,Nauete,149,0.226,-0.066
+Mambae,Rembong-Wangka,500,0.24,-0.09
+Mambae,Hawu,425,0.296,-0.028
+Mambae,Selaru,613,0.293,-0.043
+Mambae,Eastern Atadei,227,0.342,0.037
+Mambae,Termanu,305,0.321,0.007
+Mambae,Tetun Dili,69,0.233,-0.036
+Mambae,Tugun,212,0.295,-0.008
+Mambae,Waima'a,118,0.178,-0.108
+Mambae,West Damar,413,0.292,-0.031
+Manggarai,Nauete,705,0.297,-0.043
+Manggarai,Rembong-Wangka,71,0.263,-0.007
+Manggarai,Hawu,277,0.274,-0.038
+Manggarai,Selaru,1170,0.391,0.035
+Manggarai,Eastern Atadei,352,0.366,0.047
+Manggarai,Termanu,394,0.408,0.085
+Manggarai,Tetun Dili,578,0.369,0.035
+Manggarai,Tugun,707,0.472,0.131
+Manggarai,Waima'a,658,0.352,0.014
+Manggarai,West Damar,923,0.265,-0.084
+Nauete,Rembong-Wangka,634,0.19,-0.147
+Nauete,Hawu,574,0.356,0.022
+Nauete,Selaru,468,0.325,-0.002
+Nauete,Eastern Atadei,354,0.405,0.086
+Nauete,Termanu,452,0.324,-0.002
+Nauete,Tetun Dili,128,0.198,-0.089
+Nauete,Tugun,109,0.286,0.003
+Nauete,Waima'a,50,0.196,-0.064
+Nauete,West Damar,269,0.345,0.035
+Rembong-Wangka,Hawu,244,0.289,-0.019
+Rembong-Wangka,Selaru,1099,0.282,-0.072
+Rembong-Wangka,Eastern Atadei,281,0.284,-0.028
+Rembong-Wangka,Termanu,343,0.261,-0.057
+Rembong-Wangka,Tetun Dili,507,0.208,-0.122
+Rembong-Wangka,Tugun,637,0.289,-0.049
+Rembong-Wangka,Waima'a,588,0.183,-0.152
+Rembong-Wangka,West Damar,853,0.278,-0.068
+Hawu,Selaru,1034,0.431,0.079
+Hawu,Eastern Atadei,294,0.451,0.137
+Hawu,Termanu,146,0.327,0.035
+Hawu,Tetun Dili,464,0.33,0.003
+Hawu,Tugun,619,0.358,0.022
+Hawu,Waima'a,539,0.356,0.024
+Hawu,West Damar,833,0.35,0.004
+Selaru,Eastern Atadei,818,0.368,0.024
+Selaru,Termanu,900,0.321,-0.026
+Selaru,Tetun Dili,593,0.317,-0.018
+Selaru,Tugun,472,0.354,0.026
+Selaru,Waima'a,512,0.337,0.006
+Selaru,West Damar,287,0.291,-0.022
+Eastern Atadei,Termanu,252,0.294,-0.015
+Eastern Atadei,Tetun Dili,226,0.397,0.092
+Eastern Atadei,Tugun,359,0.292,-0.028
+Eastern Atadei,Waima'a,306,0.388,0.073
+Eastern Atadei,West Damar,577,0.311,-0.023
+Termanu,Tetun Dili,356,0.357,0.038
+Termanu,Tugun,512,0.233,-0.097
+Termanu,Waima'a,423,0.267,-0.057
+Termanu,West Damar,718,0.356,0.016
+Tetun Dili,Tugun,156,0.274,-0.02
+Tetun Dili,Waima'a,81,0.109,-0.165
+Tetun Dili,West Damar,369,0.33,0.01
+Tugun,Waima'a,99,0.25,-0.03
+Tugun,West Damar,218,0.333,0.029
+Waima'a,West Damar,295,0.345,0.032

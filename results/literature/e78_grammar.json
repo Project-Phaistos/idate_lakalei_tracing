@@ -1,0 +1,146 @@
+{
+ "values_sha256": "b5ad64804fb092496c4447938a1a5143f502c95e0799833db97b064c13d22363",
+ "languages": 25,
+ "features": 136,
+ "r_log_km": 0.34,
+ "condition_1": {
+  "share": 0.211,
+  "holds": false,
+  "nearest": {
+   "baik1238": {
+    "name": "Baikeno",
+    "closest": "Tetun Dili",
+    "relative": false
+   },
+   "term1237": {
+    "name": "Termanu",
+    "closest": "Tugun",
+    "relative": false
+   },
+   "waim1252": {
+    "name": "Waima'a",
+    "closest": "Tetun Dili",
+    "relative": false
+   },
+   "naue1237": {
+    "name": "Nauete",
+    "closest": "Rembong-Wangka",
+    "relative": false
+   },
+   "iliu1237": {
+    "name": "Ili'uun",
+    "closest": "Nauete",
+    "relative": false
+   },
+   "tugu1245": {
+    "name": "Tugun",
+    "closest": "Termanu",
+    "relative": false
+   },
+   "leti1246": {
+    "name": "Leti (Indonesia)",
+    "closest": "Adonara",
+    "relative": false
+   },
+   "luan1263": {
+    "name": "Luang",
+    "closest": "Adonara",
+    "relative": false
+   },
+   "sabu1255": {
+    "name": "Hawu",
+    "closest": "Dhao",
+    "relative": true
+   },
+   "dhao1237": {
+    "name": "Dhao",
+    "closest": "Waima'a",
+    "relative": false
+   },
+   "kamb1299": {
+    "name": "Kambera",
+    "closest": "Luang",
+    "relative": false
+   },
+   "lamb1273": {
+    "name": "Lamboya",
+    "closest": "Adonara",
+    "relative": false
+   },
+   "mang1405": {
+    "name": "Manggarai",
+    "closest": "West Damar",
+    "relative": false
+   },
+   "remb1250": {
+    "name": "Rembong-Wangka",
+    "closest": "Waima'a",
+    "relative": false
+   },
+   "adon1237": {
+    "name": "Adonara",
+    "closest": "Rembong-Wangka",
+    "relative": false
+   },
+   "lama1277": {
+    "name": "Lamaholot",
+    "closest": "Adonara",
+    "relative": true
+   },
+   "lewo1244": {
+    "name": "Lewotobi",
+    "closest": "Alorese",
+    "relative": true
+   },
+   "alor1247": {
+    "name": "Alorese",
+    "closest": "Kéo",
+    "relative": false
+   },
+   "sout2896": {
+    "name": "Eastern Atadei",
+    "closest": "Alorese",
+    "relative": true
+   }
+  }
+ },
+ "condition_2": {
+  "difference": -0.0076,
+  "p": 0.2916,
+  "holds": false
+ },
+ "condition_3": {
+  "mean_residual_to_timor_babar": {
+   "Rembong-Wangka": -0.075,
+   "Adonara": -0.045,
+   "Alorese": -0.043,
+   "Waima'a": -0.034,
+   "Kéo": -0.033,
+   "Tugun": -0.032,
+   "Ili'uun": -0.029,
+   "Tetun Dili": -0.027,
+   "Termanu": -0.017,
+   "Dhao": -0.014,
+   "Nauete": -0.004,
+   "Lamaholot": 0.001,
+   "Mambae": 0.003,
+   "Lewotobi": 0.004,
+   "Selaru": 0.01,
+   "Baikeno": 0.015,
+   "Hawu": 0.019,
+   "Eastern Atadei": 0.033,
+   "Kambera": 0.037,
+   "Leti (Indonesia)": 0.037,
+   "Luang": 0.039,
+   "Lamboya": 0.04,
+   "Manggarai": 0.048,
+   "Kedang": 0.049
+  },
+  "timor_babar_languages_as_far_as_mambae": [
+   "Baikeno",
+   "Leti (Indonesia)",
+   "Luang"
+  ],
+  "holds": false
+ }
+}

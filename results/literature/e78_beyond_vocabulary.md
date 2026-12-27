@@ -37,3 +37,24 @@ E5's model with sound changes in place of words. Distance between two varieties 
 - **Reported:** the mean residual of Lakalei and Idaté to Central Timor and to Eastern Timor (Tetun, Habun, Kawaimina).
 - **Reading.** The pair is *closer than distance predicts* to a group if the mean residual is below that of 95% of 10,000 shuffles of the residuals among all pairs that involve no two varieties of one language. If it is so for neither or for both, distance does not separate the two sides, and contact between neighbors explains the mixture as well as descent does.
 - The shuffle ignores that pairs sharing a language are not independent, so a result near 5% is not to be trusted.
+
+## E82: are Lakalei and Idaté outside Nuclear Central Timor? Rules, written after E78 to E81 were run
+
+Committed on 27 December 2026, before the check sources named below were opened for this purpose. **Not blind.** While the pronouns and numbers were being compared for E79 and E80, three differences stood out in LexiRumah: Kemak, Tokodede and Mambae have a new word for 'he, she' (*ua*, *u*, *ura*) and for 'they' (*romo*, *roʔo*, *rom*), and say 'twenty' as "ten two" where most neighbors say "two ten". Lakalei, Idaté and Welaun have none of the three. Under E80's own rule new pronoun stems do not count for the larger question, and they are not counted there. This test asks a narrower one.
+
+**Why it matters.** E72 (T3) showed that, if Grimes and Edwards are right about Welaun and Maubara, \*b > *h* can be inherited together with Mambae and Kemak only if Lakalei and Idaté sit *inside* Nuclear Central Timor. \*b is the strongest sound evidence for a link with Central Timor.
+
+**The claim (H).** Lakalei and Idaté do not descend from the ancestor of Kemak, Tokodede and Mambae.
+
+**An item counts** if:
+
+1. the Nuclear Central Timor form is new, and the older one is reconstructed for Proto-Malayo-Polynesian;
+2. it is in Kemak, Tokodede and Mambae, in at least 90% of the varieties recorded;
+3. Lakalei and Idaté both have a continuation of the older form, each in at least two collections made by different people, or in one if no second collection has the item, which is then said;
+4. **the loan check.** Lakalei and Idaté could once have had the new form and replaced it with Tetun's. The Mambae and Kemak varieties show how often that happens: the item counts only if at most one in ten of them has replaced it with the Tetun form. An item that fails this alone is *supporting*.
+
+**Verdict.** H is *supported* with two items that count and none pointing the other way (a new grammatical form shared by Nuclear Central Timor with Lakalei or Idaté and with no Timor-Babar language). It is *weakened* with one. Otherwise it is not shown. "Supported" is the strongest word used: the two pronouns belong to one small system and may not be independent.
+
+**Check sources.** Idaté: Ferreira (2005), Alcantara (2015). Lakalei: ALK1-026 (Kline and do Rego Fernandes 2026). Kemak: Mandaru et al. (1998), already seen for this item (*ua*, *romo*, *gulurua*).
+
+**What this cannot show.** It does not separate the three places that remain: inside Central Timor beside Welaun, a sister of Central Timor, or inside Timor-Babar. C1 stays **unresolved**.
