@@ -78,13 +78,31 @@ The other listed meanings were not found in the pages read. New words that can b
 
 ## Third result: Capell 1944
 
-Read on 25 December 2026 from the machine-read text: the comparative word list (*Oceania* 14(4): 332–337) and, in the second part (15(1)), the pages on Galoli sound changes and on numerals (pp. 21–22, 24–27, 41–42). The rest was not read.
+Read on 25 December 2026 from the machine-read text: the comparative word list (*Oceania* 14(4): 332–337) and, in the second part (15(1)), the pages on Galoli sound changes and on numerals (pp. 21–22, 24–27, 41–42). On 27 December the story in eight languages (pp. 43–47, Galoli row) was read too, and the other pages of the second part were searched for every mention of Galoli. Neither adds a \*p word.
 
 **Capell states the opposite rule.** His table (p. 22) gives Galoli *h* for \*p at the start of a word and between vowels, with *p* as a second outcome between vowels. The Galoli words with *h* that he gives for it (p. 25) are 'four' (*i-ha:t*), 'how many' and 'seven', all from the numeral series. For 'hunger', on the same page, his Galoli form has no *h*.
 
 **He saw that 'eight' does not fit.** He calls its form irregular and doubts that it continues \*walu at all (p. 27), partly because the \*l is lost too, and gives no reason for the *h*. The prefix account would explain the *h*, but not the lost \*l. His pages on numerals (pp. 41–42) discuss prefixes in Waimaha, Leti and Kisar, not the Galoli *i-*.
 
 **What it adds to the test.** The word list has *h* in 4, 7 and 8 (*iˈhait*, *iˈhitu*, *iˈhau*) and none in 3 (*iˈtelu*), which is a third source for prediction 3. It has 'hungry' without *h* (*-abˈla*), already counted. It has no new \*p word, with or without *h*, and no word for 'choose'. The count stays at three, and **"not tested" stands**.
+
+## Fourth result: a modern list, and the PARADISEC files
+
+Read on 27 December 2026. **The numerals support the claim again, but there is still no fourth word, so "not tested" stands.**
+
+**'Eighty' has no *h* either, in a source of unknown origin.** The Indonesian Wikipedia page *Bahasa Galolen* has a list of 250 words, put there in October 2021 by one editor and without a source for the words. Its spelling is uneven ('eight' is *ihad*, once *ihat*). It was not among the named sources, so it counts as weak support and not as a test passed.
+
+| | with the prefix | in the tens, without it |
+|---|---|---|
+| 4 | *ihat*, *ihaat* | *atnulu* 40 |
+| 7 | *ihitu* | *itu nulu* 70 |
+| 8 | *ihad* | *awo nulu* 80 |
+
+This is what prediction 4 said of 'seventy' and 'eighty', and 'eighty' had not been found before. The same list has *rihun ihat* 'four thousand', with the *i-* that is missing in da Silva's *rihum háate*. That fits the explanation given above for *háate*, a lost first vowel, but does not prove it. The list has no new \*p word and no word for 'choose'.
+
+**PARADISEC has little written Galoli, and no new \*p word.** Read through the author's own account: Dawson's Galoli notes (VD1-gal20140213_notes, 3 pages) and the one story with a transcript (VD1-gal20140203_01), Capell's phrase page (AC2-TGAL103) and his two-page draft (AC2-TGAL101). The words that continue \*p in them are already counted, set aside or excluded (*ihitu* 7, *ihila* 'how many', *ai-un* 'tree' with \*puqun). Not used: Capell's handwritten text (AC2-TGAL102), which has no translation, so the rules cannot be applied to it, and Dawson's other stories and sentences. Those opened or listed have recordings but no transcript, and nothing was transcribed by ear.
+
+**Sadnyana et al. 1994 is still unread.** The ministry's record exists (repositori.kemendikdasmen.go.id/3858, a 33 MB scan), but the server did not answer. The copies at CORE and Docplayer no longer open.
 
 ## The proposal
 
@@ -111,4 +129,4 @@ Galoli has *h* where its relatives have a glottal stop, between the prefix and a
 
 **Ideas tried in this round: six.** One dropped before any rules were written (*w* for \*p in 'fire'), E74, its subsidiary claim about place, E75, E76 and this one. Five failed.
 
-Sources read online on 25 December 2026: Hinton, *The languages of Wetar* (doi:10.15144/PL-503.105); Hull, *Timorese plant names and their origins*; Hull, *The languages* (archived copy, asianlang.mq.edu.au); Schapper 2020; and fourteen Galoli school books (RUMACCC, University of Melbourne, 2012 and 2013). Added later that day: da Silva 1903 (HathiTrust, hvd.hnjmcs) and Capell, *Peoples and languages of Timor*, *Oceania* 14(4): 311–337 and 15(1): 19–48 (JSTOR 40328034 and 40328039).
+Sources read online on 25 December 2026: Hinton, *The languages of Wetar* (doi:10.15144/PL-503.105); Hull, *Timorese plant names and their origins*; Hull, *The languages* (archived copy, asianlang.mq.edu.au); Schapper 2020; and fourteen Galoli school books (RUMACCC, University of Melbourne, 2012 and 2013). Added later that day: da Silva 1903 (HathiTrust, hvd.hnjmcs) and Capell, *Peoples and languages of Timor*, *Oceania* 14(4): 311–337 and 15(1): 19–48 (JSTOR 40328034 and 40328039). On 27 December: *Bahasa Galolen*, Indonesian Wikipedia (version of 15 October 2025); Virginia Dawson (collector), 2014, *Manatuto survey*, VD1, doi:10.26278/5dc582fda592f; Arthur Capell, AC2, items TGAL101 and TGAL103 (both catalog.paradisec.org.au).
