@@ -82,6 +82,24 @@ In connection with grammar, the declared chapters give only these candidates. Fo
 
 The three places are still open: beside Welaun, a sister of Central Timor, and inside Timor-Babar. The fourth, inside the group of Kemak, Tokodede and Mambae, has only weakened evidence against it, so it cannot be closed either.
 
-### Not done
+### The Kemak grammar, read directly
 
-Mandaru et al. (1998) still could not be read page by page from here. Bovensiepen (2011) has since been read in full, with small corrections to [E78's section on settlement](e78_beyond_vocabulary.md#settlement-politics-and-genetics). The rest of the Kemak grammar was gone through, but again by automatic summary. It has *ua* and *romo* in the pronoun list and in sentences, and the summary found no subject prefixes.
+Mandaru et al. (1998) had been used through automatic summaries. The user supplied the scan on 27 December 2026. The passages below were checked on the page images; the rest was searched in the scan's text, which has recognition errors. Page numbers are the printed ones.
+
+| Point | On the page | Earlier statement |
+|---|---|---|
+| Pronouns | *au, o, ua; ami, ita, ami, romo* (table, p. 30). 'You' (plural) is *ami* in the table but *emi* in sentences (p. 78) | *ua*, *romo*: right |
+| 'Twenty' | *gulurua*, and *gululima* 'fifty' (p. 49) | Right |
+| Verbs | No subject prefixes: *ua tai la* 'he doesn't go', *romo tai nio* 'they don't steal' (p. 43). The prefixes listed (p. 46) mark no person | Right |
+| 'Not' | *tai* (p. 43), *maki*, *hei tai* 'not yet' (p. 78) | Right |
+| 'Cry' | *sio* (pp. 30, 106) | Right |
+| *ma-* | On verbs and adjectives, for a state or becoming (p. 46) | Right |
+| Plural possessor *-r* | Only in the texts: *romo anar* 'their child', *romo galar* 'their name' (p. 113). The section on suffixes gives *-g, -m, -n* and explains *-r* differently (pp. 50-52) | Right, but the authors do not say so |
+
+**New: the old word for 'they' may survive in Kemak.** 'Their house' is *romo siran uma* (p. 115), and 'their garden' is *romo sian asi* (p. 114). *Siran* looks like the old pronoun \*si ida, the source of Lakalei and Idaté *sira*, kept before a possessed noun after *romo* took over elsewhere. It could also be borrowed: Tetun has *sira* too. There is one example of each form, and *sian* may be a misprint.
+
+- **If it is inherited,** *romo* did not fully replace the old pronoun in Kemak. The common ancestor could then have had both, and a language with *sira* would not be shut out of the group so easily.
+- **If it is borrowed,** Kemak took part of Tetun's 'they' while keeping *romo*, as some central Mambae varieties do with *roː sira*. E82 put the Mambae case down to Tetun; an inherited leftover is possible there as well.
+- This was noticed while reading, not predicted, and the two cannot be told apart from these examples. **No verdict changes.** E82 stays *weakened*, with one more doubt.
+
+Bovensiepen (2011) has also been read in full, with small corrections to [E78's section on settlement](e78_beyond_vocabulary.md#settlement-politics-and-genetics).
