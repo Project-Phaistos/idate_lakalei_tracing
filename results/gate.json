@@ -1,0 +1,91 @@
+{
+ "G1": {
+  "rule": "D1 known-answer clades recovered >= 80% (LexStat, primary, UPGMA)",
+  "value": 0.933,
+  "passed": true,
+  "failed": [
+   "KA2-TAP"
+  ]
+ },
+ "G2": {
+  "rule": "A1.1: LexStat recovers at least as many D2 checks as expert cognates (primary, UPGMA)",
+  "lexstat": 4,
+  "expert": 4,
+  "of": 6,
+  "passed": true,
+  "v1_rule_value": 0.667,
+  "v1_rule_passed": false
+ },
+ "G3": {
+  "rule": "B-cubed F >= 0.75, D2 LexStat vs expert",
+  "value": 0.8118,
+  "passed": true
+ },
+ "G4": {
+  "rule": "Mantel r >= 0.70 and p < 0.01, D1 LexStat vs D2 expert",
+  "value": 0.898,
+  "p": 0.0001,
+  "matched_lects": 24,
+  "passed": true
+ },
+ "passed": true,
+ "passed_under_v1_rules": false,
+ "lects_below_100_concepts_flagged": {
+  "d1-lexstat-primary": {},
+  "d1-lexstat-all": {},
+  "d1-lexstat-contact": {
+   "buna1278-bobon": 90,
+   "buna1278-malia": 76,
+   "buna1278-suai": 91
+  },
+  "d1-lexstat-tetun": {
+   "idat1237": 94,
+   "laka1255": 90,
+   "habu1241": 95,
+   "galo1243": 92
+  },
+  "d1-sca-primary": {},
+  "d1-sca-all": {},
+  "d1-sca-contact": {
+   "buna1278-bobon": 90,
+   "buna1278-malia": 76,
+   "buna1278-suai": 91
+  },
+  "d1-sca-tetun": {
+   "idat1237": 94,
+   "laka1255": 90,
+   "habu1241": 95,
+   "galo1243": 92
+  },
+  "d1-biglexstat-primary": {},
+  "d1-biglexstat-all": {},
+  "d1-biglexstat-contact": {
+   "buna1278-bobon": 88,
+   "buna1278-malia": 64,
+   "buna1278-suai": 87
+  },
+  "d1-biglexstat-tetun": {
+   "west2547-welaun": 94,
+   "west2547-mahein": 91,
+   "idat1237": 89,
+   "laka1255": 80,
+   "habu1241": 80,
+   "galo1243": 86
+  },
+  "d2-expert-primary": {},
+  "d2-expert-all": {},
+  "d2-expert-tetun": {
+   "1368": 98
+  },
+  "d2-lexstat-primary": {},
+  "d2-lexstat-all": {},
+  "d2-lexstat-tetun": {
+   "300": 87
+  },
+  "d2-sca-primary": {},
+  "d2-sca-all": {},
+  "d2-sca-tetun": {
+   "300": 87
+  }
+ }
+}

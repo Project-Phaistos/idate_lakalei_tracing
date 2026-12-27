@@ -1,0 +1,47 @@
+name: Release data checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install numerical dependencies for held-out cognate evaluation
+        run: python -m pip install numpy scikit-learn
+      - name: Validate full-reproduction command manifest
+        run: python qa/check_full_reproduction.py
+      - name: Validate committed corpus and estimate references
+        run: python qa/check_release.py
+      - name: Benchmark automatic cognate clusters against expert judgments
+        run: python qa/benchmark_cognates.py
+      - name: Ensure benchmark output is reproducible
+        run: git diff --exit-code -- qa/cognate_benchmark.json
+      - name: Evaluate cognate generalization on held-out lects and concepts
+        run: python qa/heldout_cognate_evaluation.py
+      - name: Verify held-out evaluation outputs were created
+        run: test -s qa/heldout_cognate_evaluation.json && test -s qa/cognate_review_queue.csv
+      - name: Summarize existing classification sensitivity analyses
+        run: python qa/classification_sensitivity.py
+      - name: Ensure sensitivity report is reproducible
+        run: git diff --exit-code -- qa/classification_sensitivity.json
+
+      - name: Upload held-out evaluation report and review queue
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: liabut-heldout-cognate-evaluation
+          path: |
+            qa/heldout_cognate_evaluation.json
+            qa/cognate_review_queue.csv
+          if-no-files-found: warn
+          retention-days: 30
