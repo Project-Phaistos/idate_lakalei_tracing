@@ -84,4 +84,4 @@ The three places are still open: beside Welaun, a sister of Central Timor, and i
 
 ### Not done
 
-Mandaru et al. (1998) and Bovensiepen (2011) still could not be read page by page from here. The rest of the Kemak grammar was gone through, but again by automatic summary. It has *ua* and *romo* in the pronoun list and in sentences, and the summary found no subject prefixes.
+Mandaru et al. (1998) still could not be read page by page from here. Bovensiepen (2011) has since been read in full, with small corrections to [E78's section on settlement](e78_beyond_vocabulary.md#settlement-politics-and-genetics). The rest of the Kemak grammar was gone through, but again by automatic summary. It has *ua* and *romo* in the pronoun list and in sentences, and the summary found no subject prefixes.

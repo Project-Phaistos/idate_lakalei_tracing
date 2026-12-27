@@ -76,6 +76,7 @@ Two findings could be tested, and were (Addendum 5, E13 and E14, both post hoc).
   - About 20% of lineages trace to the Neolithic dispersal.
   - The paper dates Austronesian arrival in eastern Indonesia and Timor to about 4,000 years ago from Neolithic finds.
   - It can't speak to subgrouping.
+- **Gomes et al. (2017)** compared Y-chromosome and mtDNA lineages with language in East Timor. The people sampled were pooled by district, Manatuto and Manufahi included, and genes did not follow language. The article does not name Idaté or Lakalei; its supplement could not be opened.
 - **Oliveira et al. (2022)** used ancient genomes to infer several dispersals into Wallacea. Its abstract names no Timor site.
 - **Kaiping and Klamer (2022)** assume Malayo-Polynesian speakers reached the Timor-Alor-Pantar area about 3,000 years ago.
 - **Why it matters.** None of these settles C1. Souto et al. is the only genetic study organised by Timor's language groups, and it did not sample Idaté or Lakalei. Sampling them would be a direct test.
@@ -1211,6 +1212,25 @@ Full account: [`e83_pronouns_and_placement.md`](literature/e83_pronouns_and_plac
 | E84 | Is Idaté *he* 'at' the same word as Mambae *her*? | **Does not count.** Idaté regularly keeps final *r* |
 | E85 | Does any grammar in Grimes and Edwards (2026) separate the places still open? | **No.** None of the five candidates passes |
 
+## Twenty-third round: the *h* of 'tail', and what is left to try (Addendum 37)
+
+Full account: [`e86_inserted_h.md`](literature/e86_inserted_h.md). C1 stays **unresolved**.
+
+**E86 fails.** Lakalei *hiʔon* 'tail' has the same added *h* as Welaun and Kemak. But Tetun adds it too, in 'I', and Lakalei adds it by itself in 'rain'.
+
+**What is left.** Kinds of evidence other than word lists, and why none within reach separates the three places (beside Welaun, a sister of Central Timor, inside Timor-Babar):
+
+| Evidence | Status |
+|---|---|
+| Sound changes, including irregular ones | Tested (E70, E83, E86). None passes |
+| Prefixes, suffixes, pronouns, numbers, design of the grammar | Tested (E70, E78 to E80, E82 to E85). None passes; the pronouns give weak evidence against a place inside Kemak, Tokodede and Mambae |
+| Distance on the map | Tested (E81). Contact explains the mixture as well as descent does |
+| Genetics | Cannot decide. The studies found sort people by district or do not name these two groups, and genes do not follow language in East Timor |
+| Oral history and colonial records | Bear on contact only. The stories read name no homeland |
+| Place names, archaeology, customs | Not tested, and sources were not searched for. All three placements predict much the same here, so a test could not separate them |
+
+What could still decide it is new language data: Hull's (2001b) comparison of word structure, on loan request, which is the source of the published Lakalei affixes; or a fuller Lakalei and Idaté word list and grammar from speakers.
+
 ## Not yet used, and worth getting
 
 - **Source audit, 2 December 2026** (`results/literature/wordlist_sources_audit.md`). The checks covered Glottolog 5.3, CLDF datasets on GitHub, the ACD and Ross (2025, *Diálogos* 10: 239–278). Ross lists no Lakalei, Isní or Lolein material. The new Idaté leads are:
@@ -1255,6 +1275,7 @@ Full account: [`e83_pronouns_and_placement.md`](literature/e83_pronouns_and_plac
 - Fogaça, Helem Andressa de Oliveira. 2013. *Estudo fonético e fonológico do Mambae de Same*. MA thesis, Universidade de Brasília.
 - Fogaça, Jessé Silveira. 2015. *Aspectos gramaticais da língua Makasae de Timor-Leste*. PhD thesis, Universidade de Brasília.
 - Gomes, Sibylle M. et al. 2015. Human settlement history between Sunda and Sahul: a focus on East Timor (Timor-Leste) and the Pleistocenic mtDNA diversity. *BMC Genomics* 16: 70.
+- Gomes, Sibylle M. et al. 2017. Lack of gene–language correlation due to reciprocal female but directional male admixture in Austronesians and non-Austronesians of East Timor. *European Journal of Human Genetics* 25(2): 246–252. doi:10.1038/ejhg.2016.101.
 - Greksáková, Zuzana. 2018. *Tetun in Timor-Leste: the role of language contact in its development*. PhD thesis, Universidade de Coimbra.
 - Grimes, Charles E. and Owen Edwards. 2026. *The Austronesian languages of eastern Indonesia and Timor-Leste*. Berlin: Language Science Press.
 - Hinton, Bryan. 2000. The languages of Wetar: recent survey results and word lists, with notes on Tugun grammar. In Charles E. Grimes (ed.), *Spices from the East*, 105–129. Canberra: Pacific Linguistics. doi:10.15144/PL-503.105.
