@@ -1,93 +1,110 @@
-# Where do Idaté and Lakalei belong?
+# Computational work on Idaté and Lakalei
 
-**A pre-registered lexical-phylogenetic test of two classifications of Timor's Austronesian languages**
+Idaté and Lakalei are two closely related Austronesian languages of central Timor-Leste. Scholars disagree about which of their neighbors they belong with. This repository holds a paper that tests the two main proposals by computer, with all of its data, code, rules and results.
 
-Dennis Crowley, Phaistos Labs. Working paper, December 2026.
+**Paper:** *Where do Idaté and Lakalei belong? A pre-registered lexical-phylogenetic test of two classifications of Timor's Austronesian languages.* Dennis Crowley, Phaistos Labs. Working paper, December 2026.
 
-### **[Read the paper (PDF)](paper/liabut.pdf)** · [Supplement (PDF)](paper/liabut_supplement.pdf) · [Text on GitHub](paper/liabut.md) · [How to cite](#how-to-cite)
+**[Read the paper (PDF)](paper/liabut.pdf)** · [Supplement (PDF)](paper/liabut_supplement.pdf) · [Read it on GitHub](paper/liabut.md) · [How to cite](#how-to-cite)
 
-Liabut is computational linguistics research on Idaté and Lakalei, two Austronesian languages of central Timor-Leste. This repository holds the paper together with the data, code, protocol and results behind it.
+Many files here call the study by its short name, Liabut.
 
 ## The question
 
-Scholars disagree about where the two languages belong. Hull groups them with their neighbors Mambae, Kemak and Tokodede, in what is called Central Timor. Grimes and Edwards place them in Timor-Babar, with Tetun and the languages further east. The paper tests both proposals in two ways: with family trees built from basic vocabulary, and with a word-by-word comparison of sound changes.
+| Proposal | Idaté and Lakalei belong with |
+|---|---|
+| Hull | **Central Timor**: their neighbors Mambae, Kemak and Tokodede |
+| Grimes and Edwards (2026) | **Timor-Babar**: a larger group that includes Tetun and the languages further east |
 
-**The answer so far:** the vocabulary does not settle it. The sound changes lean only weakly towards Timor-Babar: \*p points that way, \*b points to Central Timor, and once the words are weighed Lakalei is undecided. The question is still open.
-
-## Abstract
-
-Hull places Idaté and Lakalei with Mambae, Kemak and Tokodede; Grimes and Edwards (2026) place them in Timor-Babar, apart from Central Timor, on the evidence of \*p lenition. This study tests LexiRumah vocabulary using a protocol written before analysis, declared replications, and a second-round decision rule. The pre-registered lexical decision for C1 remains unresolved: lexical trees place Lakalei-Idate beside Central Timor, but support is sensitive to coding and taxon choice, Idaté alone splits support with neighboring Habu, and corrected topology tests do not reject either placement. A later, explicitly post-hoc comparative-phonological audit finds that Lakalei-Idate lacks \*ŋ > g/k, the main innovation that defines Central Timor for Grimes and Edwards, while its \*p and \*ŋ reflexes are compatible with the Timor-Babar pattern. This evidence leans only weakly towards Timor-Babar over Proto-Central-Timor membership: weighed by how regular each sound is within the two groups, the words do not decide for Lakalei, and for Idaté they lean to Timor-Babar only if \*ŋ is counted, which Edwards (2021) no longer accepts as evidence for that group. All the informative \*b words side with Central Timor. A correction identifies false-positive Indonesian-loan flags on Idaté forms for 'white' and 'hot'; the exclusions remain, so principal lexical estimates are unchanged. Lakalei-Idate's exact position within Timor-Babar remains unresolved and requires specialist review and independent replication.
-
-*C1 is the paper's main question: does Lakalei-Idate share a common ancestor with Central Timor, or with the other Timor-Babar languages?*
+Grimes and Edwards also treat Central Timor as a real group, but leave Idaté and Lakalei out of it and put Welaun in.
 
 ![Map of Timor and nearby islands showing the 24 languages in the tree analyses. Idaté and Lakalei lie between the Central Timor languages and the Eastern Timor languages.](paper/figures/map.png)
 
-*Figure 1 of the paper. Lakalei-Idate (red) lies between Central Timor (blue) and the Eastern Timor languages of Grimes and Edwards (dark gray).*
+*Figure 1 of the paper. Idaté and Lakalei (red) lie between Central Timor (blue) and the Eastern Timor languages, which Grimes and Edwards place in Timor-Babar (dark gray).*
 
-## Main findings
+## The answer so far
 
-| Evidence | Result | Status |
+**The question is still open.** The evidence does not establish either placement.
+
+- **Vocabulary does not settle it.** Family trees built from basic words put the two languages beside Central Timor. That result changes with the choice of languages and with how related words are identified, and it did not meet the rules set in advance.
+- **Sound changes lean only weakly towards Timor-Babar.** The words that had \*p in the ancestral language mostly side with Timor-Babar. The words that had \*b all side with Central Timor. Once the words are weighed, Lakalei is undecided, and Idaté leans to Timor-Babar only if \*ŋ is counted.
+- **\*ŋ is doubtful evidence.** Edwards (2021) no longer accepts it as support for Timor-Babar.
+
+An asterisk marks a sound reconstructed for an ancestral language, not one recorded from speakers.
+
+## The evidence in the paper
+
+"Informative" words are those where the two groups usually have different sounds, so that a word can point one way or the other.
+
+| Evidence | Result | When the rule was set |
 |---|---|---|
-| Vocabulary, original decision rule | Unresolved | Pre-registered |
-| Vocabulary, second-round decision rule | Unresolved: one of four conditions met | Rule declared before the analyses, after earlier results were known |
-| Lexical trees | Lakalei-Idate beside Central Timor (posterior 0.91), but sensitive to coding and choice of languages | Exploratory |
-| Sound changes, \*p and \*ŋ | Side with Timor-Babar in 10 of 11 informative words for Idaté and 9 of 11 for Lakalei | Post hoc |
-| Sound changes, \*b | Side with Central Timor in all 9 informative words for Idaté and all 8 for Lakalei | Post hoc |
-| The same words, weighed by how regular each sound is in the two groups | Lakalei undecided. Idaté leans to Timor-Babar only if \*ŋ is counted, which Edwards (2021) no longer accepts as evidence for that group | Exploratory |
-| Loans from Papuan languages or Tetun | No evidence that Papuan loans create the link to Central Timor, or that Tetun loans hide it | Exploratory |
+| Vocabulary, original rule | Unresolved | Before any analysis |
+| Vocabulary, second-round rule | Unresolved: one of four conditions met | Before the second round, but after the first results were known |
+| Family trees from vocabulary | Beside Central Timor (posterior probability 0.91), but sensitive to the choices made | Exploratory |
+| \*p and \*ŋ words | With Timor-Babar in 10 of 11 informative words for Idaté and 9 of 11 for Lakalei | After earlier results were known |
+| \*b words | With Central Timor in all 9 informative words for Idaté and all 8 for Lakalei | After earlier results were known |
+| The same words, weighed by how regular each sound is in the two groups | Lakalei undecided. Idaté leans to Timor-Babar, but not if \*ŋ is left out | Exploratory |
+| Borrowed words | No evidence that loans from Papuan languages create the link to Central Timor, or that loans from Tetun hide it. Hidden Tetun influence cannot be ruled out | Exploratory |
 
-### Newer results, not yet in the paper
+## Later tests, not in the paper
 
-These were added on 24 December 2026, under rules written before each test was run. None of them changes the findings above.
+These tests were added from 24 to 27 December 2026 and are exploratory. Their rules were written down first, though earlier results were already known. None of them settles the question.
 
-| Question | Result | Where |
+| Question | Result | Details |
 |---|---|---|
-| Do Idaté and Lakalei have different outside ties when tested separately? | Not established: a difference appears in one of four runs | [E60](results/literature/e60_e61_separate.json) |
-| Are they each other's closest relatives? | They are the closest match in every run on the full word lists, but the pair misses the 95% rule in one of four | [E61](results/literature/e60_e61_separate.json) |
-| Do new Idaté words from Ferreira's (2005) dictionary change the picture? | No: two new \*p words lean towards Timor-Babar, and the rule needed three | [E63](results/literature/e63_summary.json) |
-| Does any sound change or point of grammar settle where they belong? | No: none of 15 candidates passes the rules, on either side. Five sources could not be reached | [E70](results/LITERATURE.md#seventeenth-round-what-would-settle-it-addendum-26) |
-| Are the \*b words, which side with Central Timor, loans from a lost Austronesian language? | No for Idaté (20 of 20 words follow one pattern), and none of 13 Lakalei words breaks it once two later sources are added. The \*p words are too few to tell | [E71](results/LITERATURE.md#eighteenth-round-are-the-b-words-or-the-p-words-loans-addendum-28) |
+| Do Idaté and Lakalei have different outside ties when tested separately? | Not established: a difference appears in one of four runs | [E60](results/LITERATURE.md#thirteenth-round-idaté-and-lakalei-separately-addendum-20) |
+| Are they each other's closest relatives? | Not confirmed under the rule. Each is the other's closest match in all four runs, but support reaches the required 95% in only three | [E61](results/LITERATURE.md#thirteenth-round-idaté-and-lakalei-separately-addendum-20) |
+| Do more Idaté words from Ferreira's (2005) dictionary help? | No: it gave two new \*p words, and the rule needed three | [E63](results/LITERATURE.md#fourteenth-round-ferreiras-dictionary-and-a-recount-addendum-21) |
+| Does any sound change or point of grammar decide the matter? | No: none of 15 candidates passes the rules for either side | [E70](results/LITERATURE.md#seventeenth-round-what-would-settle-it-addendum-26) |
+| Are the \*b words loans from a lost Austronesian language? | Not for Idaté. The same holds for Lakalei only once two later sources are added. There are too few \*p words to test | [E71](results/LITERATURE.md#eighteenth-round-are-the-b-words-or-the-p-words-loans-addendum-28) |
+| What follows if the published claims are true? | Three positions remain possible: inside Central Timor, a sister of it, or inside Timor-Babar. The \*b words can support only the first | [E72](results/literature/e72_published_claims.md) |
+| Did Welaun, a Central Timor language, borrow its \*p words from Tetun? | Cannot tell: 16 of 18 words are unclear. If it did, \*p would count for more | [E73](results/literature/e73_welaun_loans.md) |
+| In this region, did \*b become *h* only where \*p had not? | No: Makuva has *h* for both | [E74](results/literature/e74_labial_chain.md) |
+| Is Galoli the closest language in its sound changes? | Not shown: it ranks sixth or seventh | [E75](results/literature/e75_neighbours.md) |
+| Do Idaté and Lakalei share many words found nowhere else? | No: three were found, and the claim needed five | [E76](results/literature/e76_shared_words.md) |
 
-## Where the evidence for each part of the paper is
+**A proposal about Galoli.** The search also suggests that Galoli, a neighboring Timor-Babar language, lost \*p completely, and that the *h* in some of its numerals is an old prefix. Eight words support this, but only three of them are new and the rule asked for five, so it remains a proposal. One word, *hihir* 'choose', may count against it. It does not place Idaté and Lakalei. See [E77](results/literature/e77_galoli.md).
 
-| Part of the paper | Files |
+## Find the evidence
+
+| To see | Go to |
 |---|---|
-| Data | [`data/`](data), [`derived/`](derived/README.md), [data dictionary](DATA_DICTIONARY.md), [sources and permissions](PROVENANCE.md) |
-| Design and declared rules | [Protocol and its dated addenda](PROTOCOL.md) |
-| Every estimate in the main text, with its source file | [`results/principal_estimates.csv`](results/principal_estimates.csv) |
-| Pre-registered tests | [Decision](results/decision.json), [results report](results/REPORT.md) |
-| Primary analysis, root and robustness | [Record of every later analysis](results/LITERATURE.md), [`results/literature/`](results/literature) |
-| Shared retentions and innovations | [The 47 decisive comparisons](derived/audit/decisive_comparisons.csv), [every exclusion](derived/audit/exclusions.csv) |
-| Welaun, the paper's secondary question | [Section in the paper's text](paper/liabut.md#welaun-c2) |
-| Sound changes | [Reflexes of \*p](derived/audit/p_reflexes.csv), [`derived/reflex_atlas/`](derived/reflex_atlas), [`derived/sound_change_matrix/`](derived/sound_change_matrix) |
-| Post-hoc sound-change audit | [Word-level counts](results/literature/e58_etymon_counts.csv), [reflexes by word](results/literature/e58_etyma_audit.csv) |
-| Weighing the words, and the loan tests | [Weights](results/literature/e67_regularity.json), [Papuan sets](results/literature/e68_direction.json), [Tetun screen](results/literature/e69_tetun.json) |
-| Paper source and figures | [`paper/latex/liabut.tex`](paper/latex/liabut.tex), [`paper/make_figures.py`](paper/make_figures.py) |
+| Word lists and other data | [`data/`](data), [`derived/`](derived/README.md), [data dictionary](DATA_DICTIONARY.md) |
+| The rules, and every dated addition to them | [Protocol](PROTOCOL.md) |
+| Main-text estimates, each with its source file | [`results/principal_estimates.csv`](results/principal_estimates.csv) |
+| Results under the original rules | [Decision](results/decision.json), [report](results/REPORT.md) |
+| All later analyses, round by round | [Record](results/LITERATURE.md), [result files](results/literature) |
+| The 47 word comparisons that matter most | [Comparisons](derived/audit/decisive_comparisons.csv), [every exclusion and its reason](derived/audit/exclusions.csv) |
+| Sound changes | [Counts by word](results/literature/e58_etymon_counts.csv), [forms behind them](results/literature/e58_etyma_audit.csv), [\*p words](derived/audit/p_reflexes.csv), [sounds by language](derived/reflex_atlas), [changes by language](derived/sound_change_matrix) |
+| Weighing the words, and the loan tests | [Weights](results/literature/e67_regularity.json), [Papuan loans](results/literature/e68_direction.json), [Tetun loans](results/literature/e69_tetun.json) |
+| Welaun, the paper's second question | [Section in the paper](paper/liabut.md#welaun-c2) |
+| Source of the paper and its figures | [`paper/latex/liabut.tex`](paper/latex/liabut.tex), [`paper/make_figures.py`](paper/make_figures.py) |
+| Code | [`src/`](src), numbered in the order it was written |
+| Working documents the paper does not rely on | [`notes/`](notes) |
 
-The code is in [`src/`](src), numbered in the order it was written. Working documents that the paper does not rely on, including a technical overview and the plan for finding more word lists, are in [`notes/`](notes).
-
-## Reproduce the paper
+## Reproduce the results
 
 ```bash
 pip install -r requirements.txt
-bash reproduce.sh principal   # main-text estimates, figures and PDFs, from the stored codings and trees
-bash reproduce.sh full        # the whole pipeline from the upstream data (many hours)
+bash reproduce.sh principal   # main-text estimates, figures and PDFs, from stored word codings and trees
+bash reproduce.sh full        # everything from the original data (many hours)
+bash paper/build.sh           # figures and PDFs only
 ```
 
-[REPLICATION.md](REPLICATION.md) lists the software needed and what counts as agreement. [FULL_REPRODUCTION.md](FULL_REPRODUCTION.md) gives every command and marks the steps that need files obtained by hand. `bash paper/build.sh` rebuilds only the figures and PDFs.
+Python packages are not enough on their own: building the PDFs needs pandoc and LaTeX, and the full run needs IQ-TREE and MrBayes. [REPLICATION.md](REPLICATION.md) lists the versions and says what counts as agreement. [FULL_REPRODUCTION.md](FULL_REPRODUCTION.md) gives every command and marks the steps that need files obtained by hand.
 
-## Checks, and what is still needed
+## What has been checked, and what has not
 
-- Automated checks run on every change; [`qa/`](qa/README.md) describes them and their limits.
-- An [internal check with separate code](qa/independent_check_2026-12-24.md) rebuilt the word lists and cognate sets exactly and recounted the sound-change words. It did not rerun the trees, and it is not an outside replication.
-- The paper still needs a [review by a specialist in these languages](SPECIALIST_REVIEW.md) and a [replication by someone not involved in the study](REPLICATION.md). Both files say exactly what to do.
+- **Automated checks** run on every change. [`qa/`](qa/README.md) describes them and their limits.
+- **An [internal check with separate code](qa/independent_check_2026-12-24.md)** rebuilt the word lists and the sets of related words exactly. It also recounted the sound-change words, found some that had been missed, and confirmed the direction of the result.
+- **An [internal rerun of the trees](qa/tree_rerun_2026-12-24.md)** with new random seeds matched 31 of the 33 main-text estimates within the set tolerances. The other two did not change any conclusion. Some slower analyses were not rerun.
+- **Still needed:** a [review by a specialist in these languages](SPECIALIST_REVIEW.md) and a [replication by someone outside the study](REPLICATION.md). Both files say what to do.
 
 ## How to cite
 
 > Crowley, Dennis. 2026. Where do Idaté and Lakalei belong? A pre-registered lexical-phylogenetic test of two classifications of Timor's Austronesian languages. Working paper, Phaistos Labs. https://github.com/Project-Phaistos/idate_lakalei_tracing
 
-[CITATION.cff](CITATION.cff) has the same reference in machine-readable form. If you use the data, please also cite the original sources listed in [PROVENANCE.md](PROVENANCE.md).
+[CITATION.cff](CITATION.cff) has the same reference in machine-readable form. If you use the data, please also cite the original sources in [PROVENANCE.md](PROVENANCE.md).
 
-## Licences
+## License
 
-The code is under the [MIT licence](LICENSE). Data keep the licences of their original sources, listed in [PROVENANCE.md](PROVENANCE.md).
+The code is under the [MIT license](LICENSE). The data keep the terms of their original sources, and not all of them are open. Check [PROVENANCE.md](PROVENANCE.md) before reusing any.
