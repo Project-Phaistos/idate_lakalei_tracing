@@ -1,0 +1,43 @@
+{
+ "varieties": 22,
+ "pairs": 94,
+ "r_log_km": 0.421,
+ "results": {
+  "Lakalei and Idaté to Central Timor": {
+   "pairs": 8,
+   "mean_residual": 0.14,
+   "p": 0.9791,
+   "closer_than_distance_predicts": false
+  },
+  "Lakalei and Idaté to Eastern Timor": {
+   "pairs": 10,
+   "mean_residual": -0.023,
+   "p": 0.3497,
+   "closer_than_distance_predicts": false
+  },
+  "Lakalei to Central Timor": {
+   "pairs": 4,
+   "mean_residual": 0.147,
+   "p": 0.927,
+   "closer_than_distance_predicts": false
+  },
+  "Lakalei to Eastern Timor": {
+   "pairs": 5,
+   "mean_residual": -0.082,
+   "p": 0.1873,
+   "closer_than_distance_predicts": false
+  },
+  "Idaté to Central Timor": {
+   "pairs": 4,
+   "mean_residual": 0.134,
+   "p": 0.8975,
+   "closer_than_distance_predicts": false
+  },
+  "Idaté to Eastern Timor": {
+   "pairs": 5,
+   "mean_residual": 0.035,
+   "p": 0.6413,
+   "closer_than_distance_predicts": false
+  }
+ }
+}
