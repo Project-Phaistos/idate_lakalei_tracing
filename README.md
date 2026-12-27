@@ -61,6 +61,8 @@ These tests were added from 24 to 27 December 2026 and are exploratory. Their ru
 | In this region, did \*b become *h* only where \*p had not? | No: Makuva has *h* for both | [E74](results/literature/e74_labial_chain.md) |
 | Is Galoli the closest language in its sound changes? | Not shown: it ranks sixth or seventh | [E75](results/literature/e75_neighbours.md) |
 | Do Idaté and Lakalei share many words found nowhere else? | No: three were found, and the claim needed five | [E76](results/literature/e76_shared_words.md) |
+| Can grammar, number systems, pronoun systems or distance decide the matter? | No: none of the four does | [E78 to E81](results/literature/e78_beyond_vocabulary.md) |
+| Are they outside the group formed by Mambae, Kemak and Tokodede? | Supported: those three have new words for 'he, she' and 'they', and Idaté and Lakalei keep the older ones. If so, and if the published classification is right, the \*b words are no evidence for Central Timor | [E82](results/literature/e78_beyond_vocabulary.md#e82-outside-nuclear-central-timor) |
 
 **A proposal about Galoli.** The search also suggests that Galoli, a neighboring Timor-Babar language, lost \*p completely, and that the *h* in some of its numerals is an old prefix. Eight words support this, but only three of them are new and the rule asked for five, so it remains a proposal. One word, *hihir* 'choose', may count against it. It does not place Idaté and Lakalei. See [E77](results/literature/e77_galoli.md).
 

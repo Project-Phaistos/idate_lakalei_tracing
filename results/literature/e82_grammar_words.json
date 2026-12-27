@@ -1,0 +1,25 @@
+{
+ "3sg": {
+  "varieties": 18,
+  "own_form": 18,
+  "tetun_form_instead": [],
+  "other": []
+ },
+ "3pl": {
+  "varieties": 20,
+  "own_form": 20,
+  "tetun_form_instead": [],
+  "other": []
+ },
+ "twenty": {
+  "varieties": 20,
+  "own_form": 16,
+  "tetun_form_instead": [
+   "mamb1306-Caile",
+   "mamb1306-Chatu",
+   "mamb1306-Claul",
+   "mamb1306-Cliqu"
+  ],
+  "other": []
+ }
+}

@@ -1187,6 +1187,20 @@ Four claims were tested, each with its rules committed first. None places Lakale
 
 E77 appears to be new. If right, Galoli has the same two labial changes as Lakalei and Idaté (\*p lost, \*b > *h*), and the loss of \*p runs through all of Wetar-Atauro.
 
+## Twenty-first round: evidence other than vocabulary (Addendum 35)
+
+Full account: [`e78_beyond_vocabulary.md`](literature/e78_beyond_vocabulary.md). The rules for E78 to E81 were committed first. Those for E82 were written after its main forms had been seen, but before its check sources were opened. C1 stays **unresolved**.
+
+| Test | Question | Result |
+|---|---|---|
+| E78 | Can the general design of the grammar (Grambank) place a language here? | **No.** It finds a known close relative in only 4 of 19 cases |
+| E79 | Do number systems decide? | **No.** |
+| E80 | Do pronoun systems decide? | **No.** |
+| E81 | Are the shared sound changes more than distance predicts? | **No**, to either side |
+| E82 | Are Lakalei and Idaté outside the group of Kemak, Tokodede and Mambae? | **Supported.** That group has new words for 'he, she' and 'they' in every variety recorded; Lakalei and Idaté have the older ones |
+
+**What it changes.** By E72 (T3), \*b > *h* could be an inherited link with Central Timor only if the pair were inside that group. If E82 holds, along with the published classification, \*b no longer supports Central Timor. It does not support Timor-Babar either.
+
 ## Not yet used, and worth getting
 
 - **Source audit, 2 December 2026** (`results/literature/wordlist_sources_audit.md`). The checks covered Glottolog 5.3, CLDF datasets on GitHub, the ACD and Ross (2025, *Diálogos* 10: 239–278). Ross lists no Lakalei, Isní or Lolein material. The new Idaté leads are:

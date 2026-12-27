@@ -1,13 +1,14 @@
-"""E78 and E81: grammar and distance as evidence other than vocabulary (Addendum 35)
+"""E78, E81 and E82: grammar and distance as evidence other than vocabulary (Addendum 35)
 
-    python3 src/58_addendum35_beyond_vocabulary.py GRAMBANK_CLDF_DIR
-        -> results/literature/e78_grammar.json, e78_pairs.csv, e81_distance.json
+    python3 src/58_addendum35_beyond_vocabulary.py GRAMBANK_CLDF_DIR LEXIRUMAH_CLDF_DIR
+        -> results/literature/e78_grammar.json, e78_pairs.csv, e81_distance.json, e82_grammar_words.json, e82_forms.csv
 """
 import csv
 import hashlib
 import json
 import math
 import os
+import re
 import sys
 from collections import defaultdict
 from itertools import combinations
@@ -96,7 +97,7 @@ def grammar(folder):
     p2 = (1 + sum(v <= observed for v in null)) / (N + 1)
 
     to_tb = {t: float(np.mean([R[frozenset((t, o))] for o in tb if o != t and frozenset((t, o)) in R])) for t in placed}
-    above = [name[t] for t in tb if to_tb[t] >= to_tb["mamb1306"]]
+    above = [name[t] for t in sorted(tb) if to_tb[t] >= to_tb["mamb1306"]]
     with open(os.path.join(OUT, "e78_pairs.csv"), "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["Language_A", "Language_B", "Km", "Difference", "Residual"])
@@ -133,6 +134,43 @@ def distance():
     return dict(varieties=len(feats), pairs=len(pairs), r_log_km=round(r, 3), results=out)
 
 
+# Nuclear Central Timor and Tetun outcomes, on forms stripped of length, stress and glottal stops.
+ITEMS = {"3sg": (r"b?ur?a?$", r"nia$"), "3pl": (r"ro(m[oa]?|o)?($|_|isi)", r"si(r|l)?a$"),
+         "twenty": (r"(sa)?(gu|ku)(lu?)?_|(sagul_)?haet_|sagul_hat_", r"rua_?nulo?u?$")}
+NUCLEAR = ("kema1243", "tuku1254", "mamb1306")
+SHOWN = NUCLEAR + ("west2547", "laka1255", "idat1237", "tetu124", "habu1241", "galo1243", "dadu1237", "midi1237",
+                   "waim1252", "naue1237", "eray1237")
+
+
+def plain(form):
+    for a, b in (("ɔ", "o"), ("ɑ", "a"), ("ɛ", "e"), ("ɾ", "r")):
+        form = form.replace(a, b)
+    return re.sub(r"[ːˑˈˌʔ.]", "", form)
+
+
+def replaced(folder):
+    """How often each Nuclear Central Timor variety has the group's own form, and how often Tetun's."""
+    table, out = [], {}
+    for r in rows(os.path.join(folder, "forms.csv")):
+        if r["Concept_ID"] in ITEMS and r["Lect_ID"].startswith(SHOWN):
+            own, tetun = (bool(re.match(p, plain(r["Form"]))) for p in ITEMS[r["Concept_ID"]])
+            table.append([r["Concept_ID"], r["Lect_ID"], r["Form"], r["Source"], "own" if own else "Tetun-like" if tetun else "other"])
+    table.sort()
+    for item in ITEMS:
+        kinds = defaultdict(set)
+        for concept, lect, _, _, kind in table:
+            if concept == item and lect.startswith(NUCLEAR):
+                kinds[lect].add(kind)
+        out[item] = dict(varieties=len(kinds), own_form=sum("own" in k for k in kinds.values()),
+                         tetun_form_instead=sorted(t for t, k in kinds.items() if k == {"Tetun-like"}),
+                         other=sorted(t for t, k in kinds.items() if k == {"other"}))
+    with open(os.path.join(OUT, "e82_forms.csv"), "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["Item", "Lect_ID", "Form", "Source", "Kind"])
+        w.writerows(table)
+    return out
+
+
 def save(name, obj):
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=1, default=bool)
@@ -143,3 +181,4 @@ def save(name, obj):
 if __name__ == "__main__":
     save("e78_grammar.json", grammar(sys.argv[1]))
     save("e81_distance.json", distance())
+    save("e82_grammar_words.json", replaced(sys.argv[2]))
