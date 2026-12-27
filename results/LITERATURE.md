@@ -1197,9 +1197,19 @@ Full account: [`e78_beyond_vocabulary.md`](literature/e78_beyond_vocabulary.md).
 | E79 | Do number systems decide? | **No.** |
 | E80 | Do pronoun systems decide? | **No.** |
 | E81 | Are the shared sound changes more than distance predicts? | **No**, to either side |
-| E82 | Are Lakalei and Idaté outside the group of Kemak, Tokodede and Mambae? | **Supported.** That group has new words for 'he, she' and 'they' in every variety recorded; Lakalei and Idaté have the older ones |
+| E82 | Are Lakalei and Idaté outside the group of Kemak, Tokodede and Mambae? | **Weakened** (first *supported*, lowered by E83). That group has new words for 'he, she' and 'they' in every variety recorded; Lakalei and Idaté have the older ones |
 
 **What it changes.** By E72 (T3), \*b > *h* could be an inherited link with Central Timor only if the pair were inside that group. If E82 holds, along with the published classification, \*b no longer supports Central Timor. It does not support Timor-Babar either.
+
+## Twenty-second round: were the pronouns inherited? (Addendum 36)
+
+Full account: [`e83_pronouns_and_placement.md`](literature/e83_pronouns_and_placement.md). The rules were committed first. C1 stays **unresolved**.
+
+| Test | Question | Result |
+|---|---|---|
+| E83 | Are the new pronouns of E82 older than the split of Kemak, Tokodede and Mambae? | **Not shown.** No variety with *ura* 'he, she' mostly keeps \*R elsewhere, and 'they' has an irregular consonant. E82 is lowered to **weakened** |
+| E84 | Is Idaté *he* 'at' the same word as Mambae *her*? | **Does not count.** Idaté regularly keeps final *r* |
+| E85 | Does any grammar in Grimes and Edwards (2026) separate the places still open? | **No.** None of the five candidates passes |
 
 ## Not yet used, and worth getting
 

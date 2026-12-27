@@ -128,6 +128,8 @@ Forms: `e82_forms.csv`. Counts: `e82_grammar_words.json`.
 - **The loan check is the strength of the result.** Central Mambae has taken over Tetun's way of saying the tens, and some of its varieties even add *sira* after their own word (*roː sira* 'they'). Yet all of them kept *ua* and *roː*. So a language here can take a good deal from Tetun without losing these two pronouns. Nor is *ni* simply Tetun *nia*.
 - **Welaun** has neither pronoun (*nia, sila*), so they mark Kemak, Tokodede and Mambae, not all of Central Timor. This agrees with Grimes and Edwards's Nuclear Central Timor.
 
+> **Lowered on 27 December 2026: E82 is now *weakened*.** The new pronouns could not be shown to be older than the split of Kemak, Tokodede and Mambae. See [E83](e83_pronouns_and_placement.md). The verdict below is the one first reached.
+
 **Verdict: H is supported.** Lakalei and Idaté probably do not come from the ancestor of Kemak, Tokodede and Mambae.
 
 **What follows for \*b.** If Grimes and Edwards are right about Welaun and Maubara, \*b > *h* could be an inherited link only for a language inside that group (E72, T3). E82 speaks against such a place on separate evidence. \*b > *h* in Lakalei and Idaté then arose on its own or spread by contact, and the strongest sound evidence for placing them with Central Timor loses its force. This rests on both E82 and the published classification.
