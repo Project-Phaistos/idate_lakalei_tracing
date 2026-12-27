@@ -20,3 +20,27 @@ Committed on 27 December 2026. C1 stays **unresolved** whatever happens here.
 - **Suggestive** if everything holds except the number of words. One shared word is a clue and no more.
 - **Fails** if a Timor-Babar language has the same *h*, or if Lakalei and Idaté mostly lack it in words of this shape.
 - **The loan question.** The *h* cannot come from Mambae or Tokodede in a word where they lack it. Kemak and Welaun are the possible sources, so whether they border Lakalei matters.
+
+## Result: it fails
+
+| Language | *h* inserted | Same shape, no *h* |
+|---|---|---|
+| Welaun | *hiʔun* 'tail', *haʔu* 'I' (\*aku) | none |
+| Kemak | *hiʔor* 'tail', *haʔan* 'root' | none |
+| Mambae | south *haː* 'root', if Grimes and Edwards are right that it once had *ʔ* | none left with *ʔ* |
+| Tokodede | none | none usable |
+| **Lakalei** | *hiʔɔn* 'tail', *huʔɑn* 'rain' (\*quzan) | none |
+| **Idaté** | *hiak* 'tail' in Bovensiepen (2011) | *jiʔan, iʔan* 'tail' in Klamer and Dawson |
+| **Tetun** (Timor-Babar) | *haʔu* 'I' (\*aku) | none |
+| Galoli (Timor-Babar) | none | *iʔun* 'tail', *iʔan* 'fish' |
+| Daduʔa (Timor-Babar) | none | *iʔuh* 'tail', *iʔa* 'fish', *aʔu* 'I' |
+| Kisar (Timor-Babar) | none | *iʔurn* 'tail', *iʔin* 'fish', *aʔarn* 'root' |
+
+Counted by hand from LexiRumah. ALK1-026 confirms the *h* of Lakalei 'rain'. Left out as unusable: words with \*b or \*p (Welaun *haʔi* 'fire', Tetun *huʔi* 'vagina', Idaté *waʔur* 'lime') and words whose ancestor was not found in the tables, such as Kemak *haʔɑr* 'sago' and Idaté *hiʔu* 'knife'.
+
+- **Condition (c) fails.** Tetun, a Timor-Babar language, has the same *h* in 'I'.
+- **Lakalei has the change as a habit of its own.** Its 'rain' *huʔɑn* has an *h* that Welaun *usan* and Kemak *usa* do not, because only Lakalei had a *ʔ* in that word. So Lakalei could have made *hiʔon* 'tail' by itself, without Central Timor.
+- **Idaté is doubtful.** Two of three sources have no *h* in 'tail'.
+- Adding *h* before a vowel is a small change, and here it happened at least twice.
+
+So the *h* of 'tail' says nothing about the placement. It should not be counted for Central Timor.

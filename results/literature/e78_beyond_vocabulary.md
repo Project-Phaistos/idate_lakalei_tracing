@@ -148,15 +148,16 @@ Forms: `e82_forms.csv`. Counts: `e82_grammar_words.json`.
 
 These bear on contact only. Nothing found here dates or traces the arrival of Idaté or Lakalei speakers.
 
-- **Samoro.** Stories told in Laclubar, the center of Idaté, say it once had to "listen to orders from the reino of Samoro" (Bovensiepen 2011: 52) and paid it tribute (p. 56). Portuguese records recognize Laclubar as a separate domain only in 1868 (p. 55). Most people in Samoro speak Tetun (census figures as given by German Wikipedia). In Laclubar people often mix Idaté and Tetun today (p. 48). This gives a known setting for Tetun influence on Idaté. The chapter gives no such account for Mambae.
-- **Origin stories** say that the first people came out of the land at Laclubar itself (p. 50). They describe no migration.
+- **Samoro.** Stories told in Laclubar, the center of Idaté, say it once had to "listen to orders from the reino of Samoro" (Bovensiepen 2011: 52). Some narrators, all from one origin house, add that it paid Samoro tribute, and that Samoro called on Same, Alas and Barique against it (p. 56). Portuguese records recognize Laclubar as a separate domain only in 1868 (p. 55). Most people in Samoro speak Tetun (census figures as given by German Wikipedia). In Laclubar people often mix Idaté and Tetun today (p. 48). This gives a known setting for Tetun influence on Idaté. The chapter gives no such account for Mambae.
+- **Origin stories** say that the first people came out of the land at Laclubar itself (p. 50). They also tell of the first ancestors traveling through the land to find a place to settle, but this summary of them names no homeland elsewhere.
 - **Lakalei.** No study of its settlement history was found.
-- **Genetics.** No study was found that sampled Idaté or Lakalei speakers. Tumonggor et al. (2014) found no link between genes and language in Belu, West Timor, so genes might not answer the question even if they were sampled.
+- **Genetics.** No study was found that names Idaté or Lakalei speakers among its samples. Gomes et al. (2017) sampled people in Manatuto and Manufahi, the districts where the two languages are spoken, but pooled them by district; the supplement that may give each person's language could not be opened. They too found that genes and languages do not match. Tumonggor et al. (2014) found no link between genes and language in Belu, West Timor, so genes might not answer the question even if they were sampled.
 
-The chapter was read through an automatic summary with quotations, not page by page.
+The chapter was first read through an automatic summary. It has since been read in full in the publisher's web edition, and the points above corrected. That edition has no page numbers, so the page numbers still come from the summary.
 
 ### Sources used here
 
 - Bovensiepen, Judith. 2011. Opening and closing the land: land and power in the Idaté highlands. In Andrew McWilliam and Elizabeth G. Traube (eds.), *Land and life in Timor-Leste*, 47–60. Canberra: ANU E Press.
+- Gomes, Sibylle M. et al. 2017. Lack of gene–language correlation due to reciprocal female but directional male admixture in Austronesians and non-Austronesians of East Timor. *European Journal of Human Genetics* 25(2): 246–252. doi:10.1038/ejhg.2016.101.
 - Skirgård, Hedvig et al. 2023. Grambank reveals the importance of genealogical constraints on linguistic diversity and highlights the impact of language loss. *Science Advances* 9(16). Data: Grambank v1.0 (github.com/grambank/grambank), CC BY 4.0.
 - LexiRumah at the commit pinned in `src/01_fetch.sh`; Alcantara (2015), Mandaru et al. (1998), Kline and do Rego Fernandes (2026) and Tumonggor et al. (2014) as in `results/LITERATURE.md`.
