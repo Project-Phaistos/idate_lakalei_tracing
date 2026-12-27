@@ -1,0 +1,132 @@
+{
+ "note": "Post hoc (Addendum 17, corrected by Addenda 19 and 27). Not part of the pre-registered decision, which stays 'unresolved'.",
+ "ct_changes_with_data": 15,
+ "by_class": {
+  "shared_not_exclusive": 5,
+  "shared_not_proto_ct": 2,
+  "sub_ct_not_shared": 2,
+  "proto_ct_not_shared": 1,
+  "proto_ct_unclear": 1,
+  "nuclear_ct_unclear": 1,
+  "separate_ct_not_shared": 1,
+  "partial": 1,
+  "ct_retention_li_tb": 1,
+  "no_data": 1
+ },
+ "proto_ct_innovations_tested": 2,
+ "proto_ct_innovations_not_shared_by_LI": 1,
+ "proto_ct_innovations_unclear": 1,
+ "word_level_tests": {
+  "p": {
+   "Lakalei": {
+    "TB_type": 6,
+    "informative_words": 7,
+    "sign_test_p": 0.125
+   },
+   "Idaté": {
+    "TB_type": 6,
+    "informative_words": 7,
+    "sign_test_p": 0.125
+   }
+  },
+  "ŋ": {
+   "Lakalei": {
+    "TB_type": 3,
+    "informative_words": 4,
+    "sign_test_p": 0.625
+   },
+   "Idaté": {
+    "TB_type": 4,
+    "informative_words": 4,
+    "sign_test_p": 0.125
+   }
+  },
+  "j": {
+   "Lakalei": {
+    "TB_type": 1,
+    "informative_words": 2,
+    "sign_test_p": 1.0
+   },
+   "Idaté": {
+    "TB_type": 1,
+    "informative_words": 2,
+    "sign_test_p": 1.0
+   }
+  },
+  "b": {
+   "Lakalei": {
+    "TB_type": 0,
+    "informative_words": 8,
+    "sign_test_p": 0.0078125
+   },
+   "Idaté": {
+    "TB_type": 0,
+    "informative_words": 9,
+    "sign_test_p": 0.00390625
+   }
+  },
+  "k": {
+   "Lakalei": {
+    "TB_type": 0,
+    "informative_words": 1,
+    "sign_test_p": 1.0
+   },
+   "Idaté": {
+    "TB_type": 0,
+    "informative_words": 1,
+    "sign_test_p": 1.0
+   }
+  }
+ },
+ "tetun_lookalike_threshold": 0.34,
+ "li_tokens": 364,
+ "li_tetun_like": 170,
+ "tests": {
+  "p": {
+   "NCT_ct_tb": "91:2",
+   "Galoli": "0:5",
+   "TB_other": "4:43",
+   "LI_non_Tetun_like": "1:5",
+   "LI_distinct_etyma": 4,
+   "p_LI_vs_NCT": 1.73043228422409e-06,
+   "p_LI_vs_TB_other": 0.46546781266933474
+  },
+  "ŋ": {
+   "NCT_ct_tb": "31:17",
+   "Galoli": "0:7",
+   "TB_other": "0:48",
+   "LI_non_Tetun_like": "0:10",
+   "LI_distinct_etyma": 4,
+   "p_LI_vs_NCT": 0.00016167820413786856,
+   "p_LI_vs_TB_other": 1.0
+  },
+  "j": {
+   "NCT_ct_tb": "35:0",
+   "Galoli": "4:3",
+   "TB_other": "4:35",
+   "LI_non_Tetun_like": "2:1",
+   "LI_distinct_etyma": 2,
+   "p_LI_vs_NCT": 0.07894736842105264,
+   "p_LI_vs_TB_other": 0.048780487804878044
+  },
+  "b": {
+   "NCT_ct_tb": "83:0",
+   "Galoli": "5:0",
+   "TB_other": "6:25",
+   "LI_non_Tetun_like": "15:0",
+   "LI_distinct_etyma": 5,
+   "p_LI_vs_NCT": 1.0,
+   "p_LI_vs_TB_other": 1.0603847936457864e-07
+  },
+  "k": {
+   "NCT_ct_tb": "85:30",
+   "Galoli": "6:0",
+   "TB_other": "15:28",
+   "LI_non_Tetun_like": "9:6",
+   "LI_distinct_etyma": 6,
+   "p_LI_vs_NCT": 0.3561604412382554,
+   "p_LI_vs_TB_other": 0.12902609796269077
+  }
+ },
+ "reading": "Lakalei-Idate lacks *ŋ > g/k, the main innovation defining Central Timor; *R > ∅ is unclear. *z > s and *-uR > o are not Proto-Central-Timor (Addendum 27). Of eleven informative *p and *ŋ words, Idaté has the Timor-Babar reflex in ten and Lakalei in nine; the exceptions are 'blow' in both (possibly sound-symbolic) and Lakalei saˈkulu 'ten' (possibly a loan). Token p-values count one word many times and should not be cited as evidence of strength. Its Central Timor-like *b > h and *k > ∅ are not Proto-Central-Timor and occur in Galoli, though in *b's informative words (nine in Idaté, eight in Lakalei) it sides with Central Timor. The evidence leans towards Timor-Babar and is provisional; membership of Eastern Timor within Timor-Babar is not decided."
+}

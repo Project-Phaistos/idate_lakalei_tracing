@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Please cite the paper. If you use the data, also cite the original sources in PROVENANCE.md."
+title: "Where do Idaté and Lakalei belong? A pre-registered lexical-phylogenetic test of two classifications of Timor's Austronesian languages"
+type: software
+authors:
+  - family-names: Crowley
+    given-names: Dennis
+    affiliation: Phaistos Labs
+version: "4.0.0"
+date-released: 2026-11-16
+license: MIT
+repository-code: "https://github.com/DenC-dev/liabut"
+keywords:
+  - Timor
+  - Austronesian
+  - subgrouping
+  - computational phylogenetics
+  - language contact
+  - pre-registration
+abstract: >-
+  Data, code, protocol and results for a pre-registered computational test of two disputed placements in the
+  Austronesian languages of Timor (Lakalei-Idate and Welaun), with a second round of analyses declared after a
+  mock referee report. Derived datasets include Grimes and Edwards's (2026) comparative tables as data, expert and
+  automatic reflex atlases, sound-change matrices, a specialist review packet, an audit trail of every exclusion,
+  a data dictionary, provenance notes and a one-command reproduction script.
+preferred-citation:
+  type: unpublished
+  title: "Where do Idaté and Lakalei belong? A pre-registered lexical-phylogenetic test of two classifications of Timor's Austronesian languages"
+  authors:
+    - family-names: Crowley
+      given-names: Dennis
+      affiliation: Phaistos Labs
+  year: 2026
+  month: 12
+  notes: "Working paper"
+  url: "https://github.com/DenC-dev/liabut"
